@@ -4,11 +4,11 @@
 <text x="24" y="34" class="t">Most used languages</text>
 <clipPath id="bar"><rect x="24" y="50" width="432" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="50" width="275.01" height="9" fill="#701516"/>
-<rect x="299.01" y="50" width="87.61" height="9" fill="#f1e05a"/>
-<rect x="386.62" y="50" width="57.62" height="9" fill="#3178c6"/>
-<rect x="444.24" y="50" width="4.64" height="9" fill="#A97BFF"/>
-<rect x="448.87" y="50" width="4.58" height="9" fill="#b07219"/>
+<rect x="24.00" y="50" width="275.08" height="9" fill="#701516"/>
+<rect x="299.08" y="50" width="87.57" height="9" fill="#f1e05a"/>
+<rect x="386.65" y="50" width="57.59" height="9" fill="#3178c6"/>
+<rect x="444.24" y="50" width="4.63" height="9" fill="#A97BFF"/>
+<rect x="448.88" y="50" width="4.58" height="9" fill="#b07219"/>
 <rect x="453.45" y="50" width="2.55" height="9" fill="#dea584"/>
 </g>
 <circle cx="29.0" cy="81" r="5" fill="#701516"/>
