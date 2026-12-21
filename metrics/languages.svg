@@ -4,21 +4,21 @@
 <text x="24" y="34" class="t">Most used languages</text>
 <clipPath id="bar"><rect x="24" y="50" width="432" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="24.00" y="50" width="261.58" height="9" fill="#701516"/>
-<rect x="285.58" y="50" width="83.27" height="9" fill="#f1e05a"/>
-<rect x="368.84" y="50" width="54.76" height="9" fill="#3178c6"/>
-<rect x="423.61" y="50" width="23.63" height="9" fill="#dea584"/>
-<rect x="447.24" y="50" width="4.41" height="9" fill="#A97BFF"/>
-<rect x="451.65" y="50" width="4.35" height="9" fill="#b07219"/>
+<rect x="24.00" y="50" width="260.89" height="9" fill="#701516"/>
+<rect x="284.89" y="50" width="83.58" height="9" fill="#f1e05a"/>
+<rect x="368.47" y="50" width="54.60" height="9" fill="#3178c6"/>
+<rect x="423.06" y="50" width="24.20" height="9" fill="#dea584"/>
+<rect x="447.27" y="50" width="4.39" height="9" fill="#A97BFF"/>
+<rect x="451.66" y="50" width="4.34" height="9" fill="#b07219"/>
 </g>
 <circle cx="29.0" cy="81" r="5" fill="#701516"/>
-<text x="40.0" y="85" class="l">Ruby 60.5%</text>
+<text x="40.0" y="85" class="l">Ruby 60.4%</text>
 <circle cx="245.0" cy="81" r="5" fill="#f1e05a"/>
 <text x="256.0" y="85" class="l">JavaScript 19.3%</text>
 <circle cx="29.0" cy="103" r="5" fill="#3178c6"/>
-<text x="40.0" y="107" class="l">TypeScript 12.7%</text>
+<text x="40.0" y="107" class="l">TypeScript 12.6%</text>
 <circle cx="245.0" cy="103" r="5" fill="#dea584"/>
-<text x="256.0" y="107" class="l">Rust 5.5%</text>
+<text x="256.0" y="107" class="l">Rust 5.6%</text>
 <circle cx="29.0" cy="125" r="5" fill="#A97BFF"/>
 <text x="40.0" y="129" class="l">Kotlin 1.0%</text>
 <circle cx="245.0" cy="125" r="5" fill="#b07219"/>
